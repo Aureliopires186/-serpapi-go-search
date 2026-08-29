@@ -1,0 +1,17 @@
+
+
+A simple Go client to search Google using the SerpApi API.
+
+This project was built to demonstrate my Go skills for the Go Developer Advocate position at SerpApi.
+
+## 🚀 How to Use
+
+1. Get your free API Key at: https://serpapi.com
+2. Set the environment variable:
+    ```bash
+    export SERPAPI_KEY=your_api_key_here
+    ```
+3. Run a search:
+    ```bash
+    go run main.go "go developers in Angola"
+    `
